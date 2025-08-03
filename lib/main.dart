@@ -11,6 +11,7 @@ void main() async{
   //   options: DefaultFirebaseOptions.currentPlatform,
   // );
   runApp( MyApp());
+  runApp( MyApp());
 }
 
 class MyApp extends StatelessWidget {
